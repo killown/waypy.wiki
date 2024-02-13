@@ -235,11 +235,11 @@ python3 -m pip install .
 # Usage
 
 ```
-import waypy
+import wayfire
 import os
 
 addr = os.getenv("WAYFIRE_SOCKET")
-sock = waypy.WayfireSocket(addr)
+sock = wayfire.WayfireSocket(addr)
 ```
 
 ## Get focused window info
