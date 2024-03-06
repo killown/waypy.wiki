@@ -1,4 +1,8 @@
 Welcome to the waypy wiki!
+
+# wayfire.ini
+required plugins: stipc, ipc, ipc-rules
+
 # WayfireSocket Methods
 
 The following methods are part of the `WayfireSocket` class and serve various purposes in interacting with the Wayfire system.
