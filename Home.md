@@ -1,6 +1,6 @@
 Welcome to the waypy wiki!
 
-# wayfire.ini
+# wayfire.ini setup
 required plugins: stipc, ipc, ipc-rules
 
 # WayfireSocket Methods
