@@ -1,4 +1,4 @@
-Welcome to the waypy wiki!
+Welcome to the wayfire wiki!
 
 # wayfire.ini setup
 required plugins: stipc, ipc, ipc-rules
