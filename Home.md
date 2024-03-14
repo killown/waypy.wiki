@@ -1,4 +1,4 @@
-Welcome to the wayfire wiki!
+Welcome to the wayfire module wiki!
 
 # wayfire.ini setup
 required plugins: stipc, ipc, ipc-rules
