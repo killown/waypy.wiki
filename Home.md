@@ -1,7 +1,7 @@
 Welcome to the wayfire module wiki!
 
-# wayfire.ini setup
-required plugins: stipc, ipc, ipc-rules
+## Edit wayfire.ini and add the required plugins for wayfire module
+plugins = stipc, ipc, ipc-rules, view-shot, wsets, place, grid, wm-actions
 
 # install
 
